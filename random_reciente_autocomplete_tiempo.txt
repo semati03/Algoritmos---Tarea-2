@@ -1,0 +1,5 @@
+Tiempo total (ms): 2644.880
+Palabras: 4194304
+Caracteres: 38597959
+Tiempo por palabra (us): 0.631
+Tiempo por caracter (us): 0.069
